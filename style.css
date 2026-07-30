@@ -1,0 +1,266 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header {
+    background-color: orange;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.nav-logo {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+}
+
+.nav-txt {
+    padding: 10px 12px;
+    text-decoration: none;
+    color: white;
+}
+
+main {
+    text-align: center;
+    padding: 250px 20px;
+    background-image: url(./image/1wn1s7.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+
+/* dark tint so white text is readable over the photo */
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.main-txt1,
+.main-txt2 {
+    position: relative;
+    z-index: 1;
+}
+
+.main-txt1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+section {
+    position: relative;
+}
+
+.section-img img {
+    display: block;
+    width: 100%;
+    margin-bottom:25px;
+}
+
+.text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 80%;
+    color: #333;        
+}
+
+.p-section {
+    font-size: 25px;
+    font-weight: bold;
+    color: orange;
+    
+}
+
+.img-fork {
+    
+    justify-content: center;
+    top:60%;
+    margin-top: 25px;
+    position:absolute;
+    bottom:5px;
+    left:43%;
+    
+}
+
+.img-fork img {
+    width: 250px;
+}
+
+.card{
+    background-image: url("./image/1wn1s7.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    
+}
+
+
+.special-card{
+    width: 40%;
+    background:white;
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow: 20px rgba(0,0,0,.3);
+    display:flex;
+    text-align: center;
+    position:relative;
+    flex-direction: column;
+}
+
+.date-card{
+    margin-top:0;
+    margin-bottom:15px;
+    font-size:0.8em;
+    color:rgb(0, 0, 0);
+}
+
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    text-align: left;
+    padding:16px 0;
+    
+    
+
+}
+.item span.des-menu{
+    color: rgb(88, 88, 88);
+    font-size:0.78em;
+}
+
+.item {
+    font-weight:600;
+    color:rgb(173, 172, 172);
+    white-space:nowrap;
+    padding-left:20px;
+}
+.price{
+    font-weight:600;
+    color:rgb(255, 154, 2);
+    white-space:nowrap;
+    padding-left:20px;
+}
+
+.special-card h2{
+    color:black;
+}
+
+.item h4{
+    color:black;
+}
+
+.event{
+    position:relative;
+    text-align: center;
+    padding:100px 20px;
+    overflow:hidden;
+
+}
+
+.img-event{
+    position:absolute;
+    top: 0;
+    left:0; right:0;
+    width:100%;
+
+    z-index:0;
+}
+
+.event-txt{
+    position:relative;
+    margin-bottom: 25px;
+    z-index:2;
+    max-width:560px;
+    text-align:center;
+    align-items: center;
+    margin-left:auto;
+    margin-right: auto;
+    
+}
+
+.image3 img{
+    width:250px;
+    object-fit:cover;
+    display:block;
+}
+.image3{
+    position:relative;
+    z-index: 1;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+
+}
+
+.event-txt p{
+    margin:0;
+    color:black;
+}
+.event-txt h1{
+    font-size: 2.8em;
+    color:orange;
+}
+
+footer{
+    background-image: url(./image/0en3sn.jpg);
+    width:100%;
+    height: 500px;
+}
+
+.footer-txt{
+    text-align: center;
+}
+
+.footer-txt h1{
+    margin:25px 0 25px;
+    padding:50px;
+    color:white;
+}
+
+.footer-time-txt{
+    
+    margin-top:45px;
+    font-size:1.2em;
+    font-weight: bold;
+    color:white;
+    margin-top: 25px;
+    text-align: center;
+    
+    padding:10px;
+    
+
+}
+
+.copyright-footer{
+    font-weight: bold;
+    margin-top:45px;
+}
+
+.footer-time{
+    background-color: gray;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
